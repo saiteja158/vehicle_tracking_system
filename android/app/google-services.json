@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "372855430234",
+    "project_id": "vehicle-tracking-system-f4934",
+    "storage_bucket": "vehicle-tracking-system-f4934.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:372855430234:android:8f2e2f3c4a5b6789012345",
+        "android_client_info": {
+          "package_name": "com.example.vehicle_tracking_system"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "372855430234-demo.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANV1A4ONRj7u-Ys9lt2MKNPI364lhjOM8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "372855430234-demo.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
